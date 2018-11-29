@@ -1,7 +1,7 @@
 About
 -----
 
-DOSLib is a library of LISP-callable functions that provide functionality not available in LISP interpreters, included with AutoCAD and BricsCAD.
+DOSLib is a library of LISP-callable functions that provide functionality not available in CAD-based LISP interpreters, included with AutoCAD and BricsCAD.
 
 Topics
 ------
