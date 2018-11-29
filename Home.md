@@ -13,8 +13,8 @@ Topics
 - [[Drive functions]] - How to use data binding and MVVM with Eto.Forms controls.
 - [[File Functions]] - How to apply platform-specific or common code to controls
 - [[Math Functions]] - How to create your own platform-specific custom controls
-- [[Path Functions] - How to embed Eto.Forms in an existing native application or vice versa.
-- [[Printer Functions] - API documentation for Eto
+- [[Path Functions]] - How to embed Eto.Forms in an existing native application or vice versa.
+- [[Printer Functions]] - API documentation for Eto
 - [[Process Functions]] - Something not working right? start here.
 - [[String Functions]] - Guide for contributing to the project
 - [[System Functions]] - Guide for contributing to the project
