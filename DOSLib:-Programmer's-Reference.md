@@ -1,4 +1,14 @@
-About
+Copyright © 1992-2018, Robert McNeel & Associates. All rights reserved.
+DOSLib is a trademark of Robert McNeel & Associates.
+
+AutoCAD, AutoLISP, Visual LISP, ADS, ARX, and ObjectARX are trademarks or registered trademarks of Autodesk, Inc.
+
+BricsCAD and BRX are trademarks or registered trademarks of Bricsys NV.
+
+DOS and Windows are trademarks or registered trademarks of Microsoft Corporation.
+
+All other brands and product brands are trademarks or registered trademarks of their respective holders.
+
 -----
 
 DOSLib is a library of LISP-callable functions that provide functionality not available in CAD-based LISP interpreters, included with AutoCAD and BricsCAD.
