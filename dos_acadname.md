@@ -6,6 +6,7 @@ Returns the product name of the running AutoCAD. Useful in determine whether or 
 `n/a`
 #### Returns
 The AutoCAD product name.
+
 **nil** on error.
 #### Example
 ```
