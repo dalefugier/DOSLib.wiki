@@ -4,7 +4,7 @@ Returns text from AutoCAD's command-line or history window.
 (dos_cmdline [T])
 ```
 ### Parameters
-**T**
+`T`
 
 If specified, text from AutoCAD's history window will be returned. Otherwise, text from AutoCAD's command-line window will be returned.
 ### Returns
