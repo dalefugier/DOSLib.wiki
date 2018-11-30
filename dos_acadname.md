@@ -4,9 +4,7 @@ Returns the product name of the running AutoCAD. Useful in determine whether or 
 (dos_acadname)
 ```
 ### Parameters
-```
-n/a
-```
+`n/a`
 ### Returns
 The AutoCAD product name.
 
