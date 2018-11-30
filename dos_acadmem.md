@@ -3,8 +3,6 @@ Returns AutoCAD memory statistics.
 ```
 (dos_acadmem)
 ```
-### Parameters
-`n/a`
 ### Returns
 A list containing AutoCAD memory statistics if successful. The list elements are as follows:
 
