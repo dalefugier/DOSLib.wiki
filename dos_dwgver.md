@@ -1,5 +1,4 @@
 Returns the version of an AutoCAD drawing file.
-***
 ## Syntax
 `(dos_dwgver filename)`
 ## Parameters
