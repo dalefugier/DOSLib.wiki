@@ -4,10 +4,6 @@ DOSLib is a library of LISP-callable functions that provide functionality not av
 ### AutoCAD Files
 | File| Description |
 | :-------------- | -------------------------------------------- |
-| DOSLib17.arx    | DOSLib for AutoCAD 2007, 2008, and 2009 (x86)|
-| DOSLib17x64.arx | DOSLib for AutoCAD 2008 and 2009 (x64)       |
-| DOSLib18.arx    | DOSLib for AutoCAD 2010, 2011 and 2012 (x86) |
-| DOSLib18x64.arx | DOSLib for AutoCAD 2010, 2011 and 2012 (x64) |
 | DOSLib19.arx    | DOSLib for AutoCAD 2013 and 2014 (x86)       |
 | DOSLib19x64.arx | DOSLib for AutoCAD 2013 and 2014 (x64)       |
 | DOSLib20.arx    | DOSLib for AutoCAD 2015 and 2016 (x86)       |
