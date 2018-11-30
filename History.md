@@ -64,9 +64,7 @@ Supports AutoCAD Release 13-14, 2000 and Visio's IntelliCAD 98
 
 ### Version 4.3 - November 1998
 
-Supports AutoCAD Release 13-14
-
-Supports Visio's IntelliCAD 98, IMSI TurboCAD Professional v5, and Visio IntelliCAD 98 
+Supports AutoCAD Release 13-14, Visio IntelliCAD 98, IMSI TurboCAD Professional v5
 
 ### Version 4.2 - August 1998
 
