@@ -1,4 +1,5 @@
 Copyright © 1992-2018, Robert McNeel & Associates. All rights reserved.
+
 DOSLib is a trademark of Robert McNeel & Associates.
 
 AutoCAD, AutoLISP, Visual LISP, ADS, ARX, and ObjectARX are trademarks or registered trademarks of Autodesk, Inc.
