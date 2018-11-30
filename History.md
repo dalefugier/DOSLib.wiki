@@ -1,50 +1,34 @@
 ### Version 9.0.3 - Current
 
-AutoCAD 2013-2019
-
-BricsCAD Pro V13-V19
+AutoCAD 2013-2019 and BricsCAD Pro V13-V19
 
 ### Version 9.0 - March 2012
 
-Supports AutoCAD 2007-2013
-
-Supports BricsCAD Pro V9-V12
+Supports AutoCAD 2007-2013 and BricsCAD Pro V9-V12
 
 ### Version 8.6 - October 2011
 
-Supports AutoCAD 2007-2012
-
-Supports BricsCAD Pro V9-V12
+Supports AutoCAD 2007-2012 and BricsCAD Pro V9-V12
 
 ### Version 8.5 - April 2011
 
-Supports AutoCAD 2000-2011
-
-Supports BricsCAD Pro V9-V11
+Supports AutoCAD 2000-2011 and BricsCAD Pro V9-V11
 
 ### Version 8.3 - June 2010
 
-Supports AutoCAD 2000-2011
-
-Supports BricsCAD Pro V9-V10
+Supports AutoCAD 2000-2011 and BricsCAD Pro V9-V10
 
 ### Version 8.2 - March 2010
 
-Supports AutoCAD 2000-2011
-
-Supports BricsCAD Pro V9-V10
+Supports AutoCAD 2000-2011, and BricsCAD Pro V9-V10
 
 ### Version 8.1 - February 2010
 
-Supports AutoCAD 2000-2010
-
-Supports BricsCAD Pro V9-V10
+Supports AutoCAD 2000-2010 and BricsCAD Pro V9-V10
 
 ### Version 8.0 - August 2009
 
-Supports AutoCAD 2000-2010
-
-Supports BricsCAD Pro V9
+Supports AutoCAD 2000-2010 and BricsCAD Pro V9
 
 ### Version 7.5 - March 2007
 
@@ -76,23 +60,17 @@ Supports AutoCAD Release 14, 2000
 
 ### Version 4.4 - May 1999
 
-Supports AutoCAD Release 13-14, 2000
-
-Supports Visio's IntelliCAD 98
+Supports AutoCAD Release 13-14, 2000 and Visio's IntelliCAD 98
 
 ### Version 4.3 - November 1998
 
 Supports AutoCAD Release 13-14
 
-Supports Visio's IntelliCAD 98
-
-Supports IMSI's TurboCAD Professional v5
+Supports Visio's IntelliCAD 98, IMSI TurboCAD Professional v5, and Visio IntelliCAD 98 
 
 ### Version 4.2 - August 1998
 
-Supports AutoCAD Release 13-14
-
-Supports Visio's IntelliCAD 98 
+Supports AutoCAD Release 13-14 and Visio's IntelliCAD 98 
 
 ### Version 4.1 - November 1997
 
@@ -112,12 +90,8 @@ Supports AutoCAD Release 12
 
 ### Version 1.0 - May 1993
 
-The first official version of DOSLib
-
-Supports AutoCAD Release 12
+The first official version of DOSLib, supports AutoCAD Release 12
 
 ### Version 0.6 - September 1992
 
-The original DOSLib posted on CompuServe
-
-Supports AutoCAD Release 12 for DOS  
+The original DOSLib posted on CompuServe, supports AutoCAD Release 12 for DOS  
