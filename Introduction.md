@@ -18,10 +18,6 @@ DOSLib is a library of LISP-callable functions that provide functionality not av
 ### BricsCAD Files
 | File| Description |
 | :-------------- | --------------------------------- |
-| DOSLib9.brx     | DOSLib for BricsCAD Pro V9        |
-| DOSLib10.brx    | DOSLib for BricsCAD Pro V10       |
-| DOSLib11.brx    | DOSLib for BricsCAD Pro V11       |
-| DOSLib12.brx    | DOSLib for BricsCAD Pro V12       |
 | DOSLib13.brx    | DOSLib for BricsCAD Pro V13 (x86) |
 | DOSLib13x64.brx | DOSLib for BricsCAD Pro V13 (x64) |
 | DOSLib14.brx    | DOSLib for BricsCAD Pro V14 (x86) |
