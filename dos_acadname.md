@@ -1,4 +1,4 @@
-Returns the product name of the running AutoCAD. Useful in determine whether or not you are running a "vertical" version of AutoCAD.
+Returns the product name of the running AutoCAD. Useful in determine whether or not you are running a vertical version of AutoCAD.
 ***
 #### Syntax
 ```
