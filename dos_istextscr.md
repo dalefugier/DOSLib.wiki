@@ -1,7 +1,7 @@
 Verifies that the AutoCAD text screen is open or visible.  If the text screen is not open, or if it is minimized, then the function will return **nil**.
 ### Syntax
 ```
-(dos_istextscr )
+(dos_istextscr)
 ```
 ### Returns
 **T** if the text screen is open.
