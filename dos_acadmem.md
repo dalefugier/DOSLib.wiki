@@ -4,43 +4,19 @@ Returns AutoCAD memory statistics.
 (dos_acadmem)
 ```
 ### Returns
-A list containing AutoCAD memory statistics if successful. The list elements are as follows:
+A list containing AutoCAD memory statistics, in bytes, if successful.
 
-`WorkingSetSize`
-
-Current working set size, in bytes.
- 
-`PeakWorkingSetSize`
-
-Peak working set size, in bytes.
- 
-`PageFaultCount`
-
-Number of page faults.
- 
-`PagefileUsage`
-
-Current space allocated for the pagefile, in bytes. Those pages may or may not be in memory.
- 
-`PeakPagefileUsage`
-
-Peak space allocated for the pagefile, in bytes.
- 
-`QuotaPagedPoolUsage`
-
-Current paged pool usage, in bytes.
- 
-`QuotaPeakPagedPoolUsage`
-
-Peak paged pool usage, in bytes.
- 
-`QuotaNonPagedPoolUsage`
-
-Current nonpaged pool usage, in bytes.
- 
-`QuotaPeakNonPagedPoolUsage`
-
-Peak nonpaged pool usage, in bytes.
+|Value                     |Description                              |
+|:------------------------ |:----------------------------------------|
+|WorkingSetSize            |Current working set size.                |
+|PeakWorkingSetSize        |Peak working set size.                   |
+|PageFaultCount            |Number of page faults.                   |
+|PagefileUsage             |Current space allocated for the pagefile.|
+|PeakPagefileUsage         |Peak space allocated for the pagefile.   |
+|QuotaPagedPoolUsage       |Current paged pool usage.                |
+|QuotaPeakPagedPoolUsage   |Peak paged pool usage.                   |
+|QuotaNonPagedPoolUsage    |Current non-paged pool usage.            |
+|QuotaPeakNonPagedPoolUsage|Peak non-paged pool usage.               |
 
 **nil** on error.
 ### Example
