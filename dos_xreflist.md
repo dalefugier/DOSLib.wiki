@@ -15,6 +15,6 @@ A list of drawing file names if successful.
 ```
 Command: (dos_xreflist)
 ("C:\\Program Files\\AutoCAD 2010\\Drawing1.dwg" "C:\\Program Files\\AutoCAD 2010\\Drawing2.dwg")
- Command: (dos_xreflist "C:\\Program Files\\AutoCAD 2010\\Sample\\1st floor.dwg")
+Command: (dos_xreflist "C:\\Program Files\\AutoCAD 2010\\Sample\\1st floor.dwg")
 ("1st floor plan.dwg" "1st floor architectural.dwg" "1st floor electrical.dwg" "1st floor lighting.dwg")
 ```
