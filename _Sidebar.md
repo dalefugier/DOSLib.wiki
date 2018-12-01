@@ -1,3 +1,4 @@
+[[Home]]\
 [[Introduction]]\
 [[CAD Function]]\
 [[Configuration Functions]]\
