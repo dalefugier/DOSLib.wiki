@@ -1,4 +1,4 @@
-Queries AutoCAD's console break handler to verify that the escape key has been pressed. Used in conjunction with the `vl-catch-all-apply` function, `dos_isbreak` is useful in breaking out of tight loops.
+Queries AutoCAD's console break handler to verify that the escape key has been pressed. Used in conjunction with the `vl-catch-all-apply` function, [[dos_isbreak]] is useful in breaking out of tight loops.
 ### Syntax
 ```
 (dos_isbreak)
