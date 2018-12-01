@@ -3,7 +3,7 @@ DOSLib is a library of LISP-callable functions that provide functionality not av
 ## DOSLib Files
 ### AutoCAD Files
 |File            |Description                           |
-|:-------------- |:-------------------------------------|
+|:---------------|:-------------------------------------|
 |DOSLib19.arx    |DOSLib for AutoCAD 2013 and 2014 (x86)|
 |DOSLib19x64.arx |DOSLib for AutoCAD 2013 and 2014 (x64)|
 |DOSLib20.arx    |DOSLib for AutoCAD 2015 and 2016 (x86)|
@@ -17,7 +17,7 @@ DOSLib is a library of LISP-callable functions that provide functionality not av
  
 ### BricsCAD Files
 |File            |Description                      |
-|:-------------- |:--------------------------------|
+|:---------------|:--------------------------------|
 |DOSLib13.brx    |DOSLib for BricsCAD Pro V13 (x86)|
 |DOSLib13x64.brx |DOSLib for BricsCAD Pro V13 (x64)|
 |DOSLib14.brx    |DOSLib for BricsCAD Pro V14 (x86)|
