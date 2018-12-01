@@ -12,7 +12,7 @@ A string containing a message.
 
 `maxvalue`
 
-An integer representing the maximum range value (between 0 and `maxvalue`) of the progress bar.
+An integer representing the maximum range value (between 0 and _maxvalue_) of the progress bar.
 
 `abs/-rel`
 
