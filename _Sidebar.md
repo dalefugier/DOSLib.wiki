@@ -12,4 +12,4 @@
 [[System Functions]]\
 [[User Interface Functions]]\
 [[DOSLib Functions]]\
-[[History]]\
+[[History]]
