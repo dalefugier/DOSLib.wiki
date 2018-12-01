@@ -10,9 +10,11 @@ Converts a Red-Green-Blue (RGB) color value to Hue-Luminance-Saturation (HLS) fo
 The red component of an RGB color value.
  
 `green`
+
 The green component of an RGB color value.
  
 `blue`
+
 The blue component of an RGB color value.
  
 `rgb`
