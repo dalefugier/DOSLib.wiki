@@ -4,7 +4,6 @@ Removes all of the of proxy objects from the current drawing. This is done by it
 (dos_proxyclean)
 ```
 ### Returns
-
 The number of proxies that were cleaned.
 
 **nil** on error.
