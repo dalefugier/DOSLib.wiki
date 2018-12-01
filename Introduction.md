@@ -1,7 +1,7 @@
 DOSLib is a library of LISP-callable functions that provide functionality not available in CAD-based LISP interpreters, included with AutoCAD and BricsCAD.
 
-## DOSLib Files
-### AutoCAD Files
+### DOSLib Files
+#### AutoCAD Files
 |File            |Description                           |
 |:---------------|:-------------------------------------|
 |DOSLib19.arx    |DOSLib for AutoCAD 2013 and 2014 (x86)|
@@ -15,7 +15,7 @@ DOSLib is a library of LISP-callable functions that provide functionality not av
 |DOSLib23.arx    |DOSLib for AutoCAD 2019 (x32)         |
 |DOSLib23x64.arx |DOSLib for AutoCAD 2019 (x64)         |
  
-### BricsCAD Files
+#### BricsCAD Files
 |File            |Description                      |
 |:---------------|:--------------------------------|
 |DOSLib13.brx    |DOSLib for BricsCAD Pro V13 (x86)|
@@ -33,7 +33,7 @@ DOSLib is a library of LISP-callable functions that provide functionality not av
 |DOSLib19.brx    |DOSLib for BricsCAD Pro V19 (x86)|
 |DOSLib19x64.brx |DOSLib for BricsCAD Pro V19 (x64)|
 
-## Installing DOSLib
+### Installing DOSLib
 Though DOSLib files can be installed in and run from any directory, the following locations are recommended for the AutoCAD environment:
 - A directory specified by the "Support File Search Path" (e.g. _C:\Program Files\AutoCAD\Support)_.
 - A directory common to multiple users (e.g. _Z:\Projects\Support_).
