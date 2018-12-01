@@ -1,4 +1,4 @@
-## DOSLib: Programmer's Reference
+### DOSLib: Programmer's Reference
 
 Copyright © 1992-2018, Robert McNeel & Associates. All rights reserved.
 
@@ -12,7 +12,7 @@ DOS and Windows are trademarks or registered trademarks of Microsoft Corporation
 
 All other brands and product brands are trademarks or registered trademarks of their respective holders.
 
-## Index
+### Index
 
 - [[Introduction]]
 - [[CAD Function]]
