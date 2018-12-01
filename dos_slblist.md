@@ -8,7 +8,7 @@ Lists the names of the slides in an AutoCAD slide library file (.SLB).
 
 The slide library filename.
  
-sort
+`sort`
 
 If not specified, the slide names will be returned in the order found in the slide library. If **T**, then the names will be sorted in ascending order. If **nil**, the names will be sorted in descending order.
 ### Returns
