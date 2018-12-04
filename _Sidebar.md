@@ -6,7 +6,7 @@
 [[Drive functions]]\
 [[File Functions]]\
 [[Math Functions]]\
-[Path Functions]]\
+[[Path Functions]]\
 [[Printer Functions]]\
 [[Process Functions]]\
 [[String Functions]]\
