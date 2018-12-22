@@ -26,10 +26,14 @@ A default return value. If entry is not found in the initialization file, defaul
  
 Note, parameters are not case sensitive, so section and entry may be in any combination of uppercase and lowercase characters.
 ### Returns
-If section is **nil**, a list of section names is returned.
-If entry is **nil**, a list of entries for the specified section is returned.
-If entry is not found, default is returned.
+If `section` is **nil**, a list of section names is returned.
+
+If `entry` is **nil**, a list of entries for the specified section is returned.
+
+If `entry` is not found, default is returned.
+
 Otherwise, a string associated with entry is returned.
+
 **nil** on error.
 ### Examples
 ```
