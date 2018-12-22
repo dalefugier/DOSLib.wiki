@@ -32,7 +32,7 @@ If `entry` is **nil**, a list of entries for the specified section is returned.
 
 If `entry` is not found, `default` is returned.
 
-Otherwise, a string associated with entry is returned.
+Otherwise, a string associated with `entry` is returned.
 
 **nil** on error.
 ### Examples
