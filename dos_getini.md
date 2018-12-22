@@ -22,7 +22,7 @@ The filename of the initialization file.
  
 `default`
 
-A default return value. If entry is not found in the initialization file, default is returned.
+A default return value. If entry is not found in the initialization file, `default` is returned.
  
 Note, parameters are not case sensitive, so section and entry may be in any combination of uppercase and lowercase characters.
 ### Returns
