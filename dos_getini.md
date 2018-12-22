@@ -30,7 +30,7 @@ If `section` is **nil**, a list of section names is returned.
 
 If `entry` is **nil**, a list of entries for the specified section is returned.
 
-If `entry` is not found, default is returned.
+If `entry` is not found, `default` is returned.
 
 Otherwise, a string associated with entry is returned.
 
