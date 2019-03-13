@@ -19,7 +19,7 @@ An integer representing the maximum range value (between 0 and _maxvalue_) of th
 An absolute position to move the progress meter, or a relative position (denoted with a negative sign) to move the progress meter.
 
 ### Returns
-**T** if successful
+**T** if successful.
 
 **nil** if not successful or on error.
 
