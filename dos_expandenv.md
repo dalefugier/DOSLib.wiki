@@ -1,6 +1,6 @@
 Expands environment-variable strings and replaces them with the values defined for the current user.
 ### Syntax
-`(dos_expand path)`
+`(dos_expandenv path)`
 ### Parameters
 `path`
 
