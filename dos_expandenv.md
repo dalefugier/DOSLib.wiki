@@ -8,7 +8,7 @@ The path to be expanded. The path can contain one or more environment-variable s
 ### Returns
 The expanded path if successful.
 
-**nil** on error.
+The original path if unsuccessful.
 ### Example
 ```
 Command: (dos_expandenv "%appdata%\\McNeel\Install.log")
