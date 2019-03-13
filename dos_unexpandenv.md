@@ -18,7 +18,7 @@ The path to be unexpanded. The following folder paths are replaced by their equi
 ### Returns
 The unexpanded path if successful.
 
-**nil** on error.
+The original path if unsuccessful.
 ### Example
 ```
 Command: (dos_unexpandenv "C:\\Users\\Dale\\AppData\\Roaming\\McNeel\Install.log")
