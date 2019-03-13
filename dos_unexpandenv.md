@@ -5,6 +5,7 @@ Replaces certain folder names in a fully qualified path with their associated en
 `path`
 
 The path to be unexpanded. The path can contain one or more environment-variable strings in the form: `%variableName%`. For each such reference, the `%variableName%` portion is replaced with the current value of that environment variable. Case is ignored when looking up the environment-variable name. If the name is not found, the `%variableName%` portion is left unexpanded.
+
 | Subtype | | | |  Description |
 |:--------|:-:|:-:|:-:|:--------|
 | Empty   | | | | Variant is uninitialized.  Value is 0 for numeric variables or a zero-length string () for string variables.   |
