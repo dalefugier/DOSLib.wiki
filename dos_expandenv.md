@@ -5,7 +5,7 @@ Expands environment-variable strings and replaces them with the values defined f
 `path`
 
 The path to be expanded. The path can contain one or more environment-variable strings in the form: `%variableName%`. For each such reference, the `%variableName%` portion is replaced with the current value of that environment variable. Case is ignored when looking up the environment-variable name. If the name is not found, the `%variableName%` portion is left unexpanded.
-## Returns
+### Returns
 The expanded path if successful.
 
 **nil** on error.
