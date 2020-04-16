@@ -1,5 +1,5 @@
 [[dos_adminp]] - Checks the administrative status of the current user.\
-[[dos_asynckeystate]] - Determines whether a key is up or down at the time the function is called.\
+[[dos_asynckeystate]] - Determines whether a key is up or down.\
 [[dos_beep]] - Plays a Windows sound.\
 [[dos_capslock]] - Manipulates the `Caps Lock` key.\
 [[dos_cdate]] - Returns a formatted date/time string.\
