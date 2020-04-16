@@ -1,10 +1,10 @@
 Retrieves the specified system metric or system configuration setting. For more information, see MSDN for information on the [GetSystemMetrics](https://docs.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-getsystemmetrics) Windows API function.
 ### Syntax
 ```
-(dos_systemmetrics nIndex)
+(dos_systemmetrics index)
 ```
 ### Parameters
-`nIndex`
+`index`
 
 he system metric or configuration setting to be retrieved.  or more information, see MSDN for information on the [GetSystemMetrics](https://docs.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-getsystemmetrics) Windows API function.
 ### Returns
