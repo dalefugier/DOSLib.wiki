@@ -1,6 +1,6 @@
 [[dos_acadmem]] - Return AutoCAD memory usage information.\
 [[dos_acadname]] - Returns the product name of the running AutoCAD.\
-\[[dos_acitorgb]] - Converts an AutoCAD color into an RGB color.\
+[[dos_acitorgb]] - Converts an AutoCAD color into an RGB color.\
 [[dos_arxlist]] - Returns a list of loaded ARX applications.\
 [[dos_cleardbmod]] - Clears the `DBMOD`, or drawing modification status, system variable.\
 [[dos_closeall]] - Closes all open AutoCAD drawing files.\
