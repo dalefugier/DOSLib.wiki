@@ -6,7 +6,7 @@ Retrieves the specified system metric or system configuration setting. For more 
 ### Parameters
 `index`
 
-he system metric or configuration setting to be retrieved.  or more information, see MSDN for information on the [GetSystemMetrics](https://docs.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-getsystemmetrics) Windows API function.
+The system metric or configuration setting to be retrieved.  or more information, see MSDN for information on the [GetSystemMetrics](https://docs.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-getsystemmetrics) Windows API function.
 ### Returns
 The return value is the requested system metric or configuration setting.
 ### Examples
