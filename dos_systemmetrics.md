@@ -12,5 +12,7 @@ The return value is the requested system metric or configuration setting.
 ### Examples
 ```
 Command: (setq SM_SWAPBUTTON 23)
+23
 Command: (dos_systemmetrics SM_SWAPBUTTON)
+0
 ```
