@@ -11,6 +11,12 @@ The virtual-key code. For more information, see [Virtual Key Codes](https://docs
 If the function succeeds, the return value specifies whether the key was pressed since the last call to **dos_asynckeystate**, and whether the key is currently up or down. If the most significant bit is set, the key is down, and if the least significant bit is set, the key was pressed after the previous call to **dos_asynckeystate**.
 ### Examples
 ```
-Command: (setq rc (dos_asynckeystate 32)))
-"C:\\Program Files\\AutoCAD 2010\\Sample\\A-01.dwg"
+Command: (setq SB 32768)
+32768
+Command: (setq VK_SHIFT 16)
+32
+Command: (= (logand (dos_asynckeystate VK_SHIFT) SB) SB)
+nil
+Command: (= (logand (dos_asynckeystate VK_SHIFT) SB) SB)
+T
 ```
