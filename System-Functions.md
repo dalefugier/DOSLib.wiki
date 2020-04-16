@@ -18,7 +18,7 @@
 [[dos_mem]] - Returns system memory information.\
 [[dos_nicinfo]] - Returns detailed information on the system's network adapters.\
 [[dos_numlock]] - Manipulates the `Num Lock` key.\
-[[dos_pause] - Pauses program execution.\
+[[dos_pause]] - Pauses program execution.\
 [[dos_printscrn]] - Screen capture utility.\
 [[dos_scrolllock]] - Manipulates the `Scroll Lock` key.\
 [[dos_sortlist]] - Sorts a list of numbers or strings.\
