@@ -29,5 +29,4 @@
 [[dos_username]] - Returns the current user.\
 [[dos_ver]] - Returns the operating system version number.\
 [[dos_wav]] - Plays a waveform audio file.\
-[[dos_winhelp]] - Displays a Windows Help file.\
-
+[[dos_winhelp]] - Displays a Windows Help file.
