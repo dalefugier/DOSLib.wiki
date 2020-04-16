@@ -24,7 +24,7 @@
 [[dos_sortlist]] - Sorts a list of numbers or strings.\
 [[dos_speaker]] - Plays a sound through the PC speaker.\
 [[dos_systemmetrics]] - Retrieves the specified system metric or system configuration setting.\
-[[dos_tickcount]] - Returns the number of milliseconds since the device booted.
+[[dos_tickcount]] - Returns the number of milliseconds since the device booted.\
 [[dos_time]] - Returns or sets the system time.\
 [[dos_username]] - Returns the current user.\
 [[dos_ver]] - Returns the operating system version number.\
