@@ -1,7 +1,7 @@
 [[dos_adminp]] - Checks the administrative status of the current user.\
 [[dos_asynckeystate]] - Determines whether a key is up or down.\
 [[dos_beep]] - Plays a Windows sound.\
-[[dos_capslock]] - Manipulates the `Caps Lock` key.\
+[[dos_capslock]] - Manipulates the <kbd>CapsLock</kbd> key.\
 [[dos_cdate]] - Returns a formatted date/time string.\
 [[dos_clipboard]] - Returns or sets Windows Clipboard text.\
 [[dos_cmdargs]] - Retrieves the command-line arguments used to launch AutoCAD.\
