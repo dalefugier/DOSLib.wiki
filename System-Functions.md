@@ -1,7 +1,7 @@
 [[dos_adminp]] - Checks the administrative status of the current user.\
 [[dos_asynckeystate]] - Determines whether a key is up or down.\
 [[dos_beep]] - Plays a Windows sound.\
-[[dos_capslock]] - Manipulates the <kbd>CapsLock</kbd> key.\
+[[dos_capslock]] - Manipulates the <kbd>Caps Lock</kbd> key.\
 [[dos_cdate]] - Returns a formatted date/time string.\
 [[dos_clipboard]] - Returns or sets Windows Clipboard text.\
 [[dos_cmdargs]] - Retrieves the command-line arguments used to launch AutoCAD.\
@@ -17,10 +17,10 @@
 [[dos_macaddress]] - Returns the system's MAC address.\
 [[dos_mem]] - Returns system memory information.\
 [[dos_nicinfo]] - Returns detailed information on the system's network adapters.\
-[[dos_numlock]] - Manipulates the `Num Lock` key.\
+[[dos_numlock]] - Manipulates the <kbd>Num Lock</kbd> key.\
 [[dos_pause]] - Pauses program execution.\
 [[dos_printscrn]] - Screen capture utility.\
-[[dos_scrolllock]] - Manipulates the `Scroll Lock` key.\
+[[dos_scrolllock]] - Manipulates the <kbd>Scroll Lock</kbd> key.\
 [[dos_sortlist]] - Sorts a list of numbers or strings.\
 [[dos_speaker]] - Plays a sound through the PC speaker.\
 [[dos_systemmetrics]] - Retrieves the specified system metric or system configuration setting.\
