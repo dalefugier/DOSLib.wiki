@@ -1,6 +1,6 @@
 ### Version 9.0.3 - Current
 
-AutoCAD 2013-2019 and BricsCAD Pro V13-V19
+AutoCAD 2013-2021 and BricsCAD Pro V13-V19
 
 ### Version 9.0 - March 2012
 
