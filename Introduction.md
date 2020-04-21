@@ -10,9 +10,9 @@ DOSLib is a library of LISP-callable functions that provide functionality not av
 |DOSLib20x64.arx |DOSLib for AutoCAD 2015 and 2016 (x64)|
 |DOSLib21.arx    |DOSLib for AutoCAD 2017 (x86)         |
 |DOSLib21x64.arx |DOSLib for AutoCAD 2017 (x64)         |
-|DOSLib22.arx    |DOSLib for AutoCAD 2018 (x32)         |
+|DOSLib22.arx    |DOSLib for AutoCAD 2018 (x86)         |
 |DOSLib22x64.arx |DOSLib for AutoCAD 2018 (x64)         |
-|DOSLib23.arx    |DOSLib for AutoCAD 2019 and 2020 (x32)|
+|DOSLib23.arx    |DOSLib for AutoCAD 2019 and 2020 (x86)|
 |DOSLib23x64.arx |DOSLib for AutoCAD 2019 and 2020 (x64)|
 |DOSLib24x64.arx |DOSLib for AutoCAD 2021               |
  
