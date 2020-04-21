@@ -14,6 +14,7 @@ DOSLib is a library of LISP-callable functions that provide functionality not av
 |DOSLib22x64.arx |DOSLib for AutoCAD 2018 (x64)         |
 |DOSLib23.arx    |DOSLib for AutoCAD 2019 and 2020 (x32)|
 |DOSLib23x64.arx |DOSLib for AutoCAD 2019 and 2020 (x64)|
+|DOSLib24x64.arx |DOSLib for AutoCAD 2021               |
  
 #### BricsCAD Files
 |File            |Description                      |
