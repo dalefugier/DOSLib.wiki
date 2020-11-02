@@ -9,6 +9,8 @@ Determines whether a key is up or down at the time the function is called, and w
 The virtual-key code. For more information, see [Virtual Key Codes](https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes).
 ### Returns
 If the function succeeds, the return value specifies whether the key was pressed since the last call to **dos_asynckeystate**, and whether the key is currently up or down. If the most significant bit is set, the key is down, and if the least significant bit is set, the key was pressed after the previous call to **dos_asynckeystate**.
+### Returns
+9.1
 ### Examples
 ```
 Command: (setq SHORT_MAX 32768)
