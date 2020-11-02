@@ -35,6 +35,7 @@ DOSLib is a library of LISP-callable functions that provide functionality not av
 |DOSLib19x64.brx |DOSLib for BricsCAD Pro V19 (x64)|
 |DOSLib20.brx    |DOSLib for BricsCAD Pro V20 (x86)|
 |DOSLib20x64.brx |DOSLib for BricsCAD Pro V20 (x64)|
+|DOSLib21x64.brx |DOSLib for BricsCAD Pro V21 (x64)|
 
 ### Installing DOSLib
 Though DOSLib files can be installed in and run from any directory, the following locations are recommended for the AutoCAD environment:
