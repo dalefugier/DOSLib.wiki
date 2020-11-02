@@ -25,4 +25,4 @@
 [[dos_proplist]] - Displays a dialog box with a properties list box.\
 [[dos_splash]] - Displays a modeless splash screen bitmap.\
 [[dos_traywnd]] - Displays a popup tray window.\
-[[dos_waitcursor]] - Manipulates the hourglass cursor.\
+[[dos_waitcursor]] - Manipulates the hourglass cursor.
