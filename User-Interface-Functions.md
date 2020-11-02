@@ -6,12 +6,12 @@
 [[dos_getcancel]] - Displays a modeless dialog box with a cancel button.\
 [[dos_getcolor]] - Displays a color selection dialog box.\
 [[dos_getdate]] - Displays a date selection dialog box.\
-[[dos_getint]] - Dialog box equivalent to **getint**.\
+[[dos_getint]] - Dialog box equivalent to `getint`.\
 [[dos_getpassword]] - Displays a password entry dialog box.\
 [[dos_getprogress]] - Displays a modeless dialog box with a progress meter.\
-[[dos_getreal]] - Dialog box equivalent to **getreal**.\
+[[dos_getreal]] - Dialog box equivalent to `getreal`.\
 [[dos_getsecret]] - Retrieves a password string from the command line.\
-[[dos_getstring]] - Dialog box equivalent to **getstring**.\
+[[dos_getstring]] - Dialog box equivalent to `getstring`.\
 [[dos_htmlbox]] - Displays a web page in a dialog box.\
 [[dos_htmlboxex]] - Displays an HTML web page in a modeless, sizable dialog box.\
 [[dos_htmldialog]] - Creates a dialog box that displays HTML.\
