@@ -1,4 +1,17 @@
-DOSLib is a library of LISP-callable functions that provide functionality not available in CAD-based LISP programming languages, included with AutoCAD and BricsCAD.
+DOSLib is a library of LISP-callable functions that provide functionality not available in CAD-based LISP programming languages, included with AutoCAD, BricsCAD, and ZWCAD. DOSLib extends the LISP languages, supplied by these applications, by providing the following functionality:
+ 
+* Drive functions to check for drives, change between drives, and check available disk space.
+* Path functions to manipulate path specifications.
+* Directory functions to create, rename, remove, select, and change directories. Functions to return special operating system directories are also provided.
+* File functions to copy, delete, move, rename, and select files. Functions for getting directory listings, searching and finding multiple instances of files, and changing file attributes are also provided.
+* Printer functions to get and set default printers, and spool print files.
+* Configuration functions to manipulate Windows-style initialization (.INI) files, and access the Windows Registry.
+* Process functions to run internal OS commands or other programs.
+* User interface functions to get strings, integers, reals, and lists from the user. Functions for displaying Windows message boxes, progress meters, and splash screens are also provided.
+* String functions to tokenize strings, extract characters, find characters, insert, remove, and replace characters, and trim characters.
+* Math functions to help with trigonometric calculations, vector manipulation, statistical analysis, and more.
+* CAD functions to save all and close all open files. Functions for previewing drawing and listing xrefs are also provided.
+* System and other functions, like getting system information, sorting lists, changing the system date and time, manipulating the keyboard, and playing sounds.
 
 ### DOSLib Files
 #### AutoCAD Files
