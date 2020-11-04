@@ -16,6 +16,12 @@ DOSLib extends the LISP languages, supplied by these applications, by providing 
 * [System and other functions](https://github.com/dalefugier/DOSLib/wiki/System-Functions), like getting system information, sorting lists, changing the system date and time, manipulating the keyboard, and playing sounds.
 
 ## Installing
+### Installing DOSLib
+Though DOSLib files can be installed in and run from any directory, the following locations are recommended for most environments:
+- A directory specified by the application's `Support File Search Path`.
+- A directory common to multiple users.
+- The directory where the application executable file is located.
+
 ### DOSLib Files
 #### AutoCAD Files
 |File            |Description                           |
@@ -53,12 +59,6 @@ DOSLib extends the LISP languages, supplied by these applications, by providing 
 |DOSLib20x64.brx |DOSLib for BricsCAD Pro V20 (x64)|
 |DOSLib21x64.brx |DOSLib for BricsCAD Pro V21 (x64)|
 
-### Installing DOSLib
-Though DOSLib files can be installed in and run from any directory, the following locations are recommended for the AutoCAD environment:
-- A directory specified by the `Support File Search Path`.
-- A directory common to multiple users.
-- The directory where the application executable file is located.
-
 ## Loading
 ### Loading Manually
 You can load DOSLib manually several ways. Check the on-line help or written documentation included with your CAD for details on loading applications.
@@ -76,19 +76,13 @@ To load DOSLib manually from AutoCAD using the `APPLOAD` command:
 DOSLib can also be automatically loaded in several ways. Check the on-line help or written documentation included with your application for details on loading AutoCAD ARX applications.
 
 To load DOSLib automatically from AutoCAD:
-Add the appropriate DOSLib ARX filename to the ACAD.RX file, or
+* Add the appropriate DOSLib ARX filename to the **ACAD.RX** file, or
+* Add an ARXLOAD function to either the **ACAD.LSP** or **menu.MNL** file, or
+* Add appropriate DOSLib ARX to the AutoCAD Startup Suite.
 
-Add an ARXLOAD function to either the ACAD.LSP or menu.MNL file, or
+Note, if you choose the `ARXLOAD` method, the `ARXLOAD` function must be part of the `S::STARTUP` function. This is because AutoCAD does not initialize ARX until `S::STARTUP`. Also, AutoCAD processes the **ACAD.LSP** file before any **menu.MN**L file. If both files have a `S::STARTUP` function, only the function in **menu.MNL** is interpreted.
 
-Add appropriate DOSLib ARX to the AutoCAD Startup Suite.
-
- 
-
-If you choose the ARXLOAD method, the ARXLOAD function must be part of the S::STARTUP function. This is because AutoCAD does not initialize ARX until S::STARTUP. Also, AutoCAD processes the ACAD.LSP file before any menu.MNL file. If both files have a S::STARTUP function, only the function in menu.MNL is interpreted.
-
- 
-
-The `DOSLibLoader`, shown below, shown in the help could be improved by adding a check of the underlying CAD application and adjusting the arx to load to suit. The following example allows it to work for BricsCAD & AutoCAD.
+The `DOSLibLoader` method, shown below, is an example of how you can automatically load the correct version of DOSLib in your supporting CAD application:
 
 ```
 ; Function to load DOSLib.
@@ -130,12 +124,12 @@ The `DOSLibLoader`, shown below, shown in the help could be improved by adding a
 	(princ)
 )
 ```
-# Loading On Demand
-DOSLib has the ability to be demand-loaded by AutoCAD. Note, applications that implement demand loading on AutoCAD startup will be loaded before those listed in ACAD.RX.
+## Loading On Demand
+DOSLib has the ability to be demand-loaded by CAD applications. Note, applications that implement demand loading on AutoCAD startup will be loaded before those listed in **ACAD.RX**.
 
 When DOSLib is loaded the first time, using any of the above methods, it automatically registers itself with AutoCAD as an application that can be demand-loaded. The initial configuration is to be demand-loaded at command invocation.
 
-Upon subsequent AutoCAD sessions, it is only necessary to enter 'DOSLIB' from the AutoCAD command prompt to load DOSLib. DOSLib can also be configured to demand-load every time AutoCAD starts. See the dos_demandload function documentation for details.
+Upon subsequent AutoCAD sessions, it is only necessary to enter `DOSLIB` from the AutoCAD command prompt to load DOSLib. DOSLib can also be configured to demand-load every time AutoCAD starts. See the **[dos_demandload](https://github.com/dalefugier/DOSLib/wiki/dos_demandload)** function documentation for details.
 
  
 
