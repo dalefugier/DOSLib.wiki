@@ -16,7 +16,6 @@ DOSLib extends the LISP languages, supplied by these applications, by providing 
 * [System and other functions](https://github.com/dalefugier/DOSLib/wiki/System-Functions), like getting system information, sorting lists, changing the system date and time, manipulating the keyboard, and playing sounds.
 
 ## Installing
-### Installing DOSLib
 Though DOSLib files can be installed in and run from any directory, the following locations are recommended for most environments:
 - A directory specified by the application's `Support File Search Path`.
 - A directory common to multiple users.
