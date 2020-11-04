@@ -55,9 +55,9 @@ DOSLib extends the LISP languages, supplied by these applications, by providing 
 
 ### Installing DOSLib
 Though DOSLib files can be installed in and run from any directory, the following locations are recommended for the AutoCAD environment:
-- A directory specified by the "Support File Search Path" (e.g. _C:\Program Files\AutoCAD\Support)_.
-- A directory common to multiple users (e.g. _Z:\Projects\Support_).
-- The directory where the application executable file is located (e.g. _C:\Program Files\AutoCAD_).
+- A directory specified by the `Support File Search Path`.
+- A directory common to multiple users.
+- The directory where the application executable file is located.
 
 ## Loading
 ### Loading Manually
@@ -88,52 +88,52 @@ If you choose the ARXLOAD method, the ARXLOAD function must be part of the S::ST
 
  
 
-Also, AutoCAD does not have a system variable that allows you to determine whether or not you are running a 32-bit or a 64-bit version of AutoCAD. So, in order to automatically load the correct version of DOSLib, you will need a function that is similar to the following:
+The `DOSLibLoader`, shown below, shown in the help could be improved by adding a check of the underlying CAD application and adjusting the arx to load to suit. The following example allows it to work for BricsCAD & AutoCAD.
 
- 
+```
+; Function to load DOSLib.
+; DOSLib extends AutoLISP, providing a large number of additional functions
+; Source:
+; https://wiki.mcneel.com/doslib/home
 
-(defun DOSLibLoader (/ acad proc fname)
+; Updated to allow adjustment to the underlying CAD application.
 
-  ; Determine the version of AutoCAD
-
-  (setq acad (substr (getvar "ACADVER") 1 2))
-
-  ; Determine the system's processor architecture
-
-  (setq proc (= "AMD64" (getenv "PROCESSOR_ARCHITECTURE")))
-
-  ; Build a file name string
-
-  (if proc
-
-    (setq fname (strcat "DOSLib" acad "x64.arx"))
-
-    (setq fname (strcat "DOSLib" acad ".arx"))
-
-  )
-
-  ' If found in AutoCAD's search path, load it
-
-  (if (findfile fname)
-
-    (arxload fname nil)
-
-    (prompt (strcat "\n" fname " not found."))
-
-  )
-
-  (princ)
-
+(defun DOSLibLoader (/ prog acadv ext proc fname)
+	; Retrieve CAD platform details
+	(setq prog (getvar "Program"))
+	; Determine the version of the CAD Application
+	; and the arx file type to use
+	(cond
+		; BricsCAD
+		((= prog "BRICSCAD") 
+			(setq acadv (substr (getvar "_VERNUM") 1 2))
+			(setq ext ".brx")
+		)
+		; AutoCAD
+		((= prog "acadv")
+			(setq acadv (substr (getvar "ACADVER") 1 2))
+			(setq ext ".arx")
+		)
+	)
+	; Determine the system's processor architecture
+	(setq proc (= "AMD64" (getenv "PROCESSOR_ARCHITECTURE")))
+	; Build a file name string
+	(if proc
+		(setq fname (strcat "DOSLib" acadv "x64" ext))
+		(setq fname (strcat "DOSLib" acadv ext))
+	)
+	; If found on the search path, load it
+	(if (findfile fname)
+		(arxload fname nil)
+		(prompt (strcat "\n" fname " not found.")) ; Otherwise prompt that it's missing
+	)
+	(princ)
 )
-
-Demand-loading DOSLib
+```
+# Loading On Demand
 DOSLib has the ability to be demand-loaded by AutoCAD. Note, applications that implement demand loading on AutoCAD startup will be loaded before those listed in ACAD.RX.
 
- 
-
 When DOSLib is loaded the first time, using any of the above methods, it automatically registers itself with AutoCAD as an application that can be demand-loaded. The initial configuration is to be demand-loaded at command invocation.
-
- 
 
 Upon subsequent AutoCAD sessions, it is only necessary to enter 'DOSLIB' from the AutoCAD command prompt to load DOSLib. DOSLib can also be configured to demand-load every time AutoCAD starts. See the dos_demandload function documentation for details.
 
