@@ -129,8 +129,6 @@ DOSLib has the ability to be demand-loaded by CAD applications. Note, applicatio
 
 When DOSLib is loaded the first time, using any of the above methods, it automatically registers itself with AutoCAD as an application that can be demand-loaded. The initial configuration is to be demand-loaded at command invocation.
 
-Upon subsequent AutoCAD sessions, it is only necessary to enter `DOSLIB` from the AutoCAD command prompt to load DOSLib. DOSLib can also be configured to demand-load every time AutoCAD starts. See the **[dos_demandload](https://github.com/dalefugier/DOSLib/wiki/dos_demandload)** function documentation for details.
+Upon subsequent AutoCAD sessions, it is only necessary to enter `DOSLIB` from the AutoCAD command prompt to load DOSLib. DOSLib can also be configured to demand-load every time AutoCAD starts. See the [dos_demandload](https://github.com/dalefugier/DOSLib/wiki/dos_demandload) function documentation for details.
 
- 
-
-If you ever change the location of DOSLib, you will need to manually load DOSLib once for it to automatically re-register itself with AutoCAD.
+If you ever change the location of DOSLib, you will need to manually load DOSLib once for it to automatically re-register itself with your application.
