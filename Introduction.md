@@ -84,7 +84,6 @@ Note, if you choose the `ARXLOAD` method, the `ARXLOAD` function must be part of
 The `DOSLibLoader` function is an example of how you can automatically load the correct version of DOSLib in your supporting CAD application:
 
 ```
-; Function to load DOSLib.
 (defun DOSLibLoader (/ prog acadv ext proc fname)
   ; Retrieve CAD platform details
   (setq prog (getvar "Program"))
