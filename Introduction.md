@@ -82,46 +82,40 @@ To load DOSLib automatically from AutoCAD:
 
 Note, if you choose the `ARXLOAD` method, the `ARXLOAD` function must be part of the `S::STARTUP` function. This is because AutoCAD does not initialize ARX until `S::STARTUP`. Also, AutoCAD processes the **ACAD.LSP** file before any **menu.MN**L file. If both files have a `S::STARTUP` function, only the function in **menu.MNL** is interpreted.
 
-The `DOSLibLoader` method, shown below, is an example of how you can automatically load the correct version of DOSLib in your supporting CAD application:
+The `DOSLibLoader` function is an example of how you can automatically load the correct version of DOSLib in your supporting CAD application:
 
 ```
 ; Function to load DOSLib.
-; DOSLib extends AutoLISP, providing a large number of additional functions
-; Source:
-; https://wiki.mcneel.com/doslib/home
-
-; Updated to allow adjustment to the underlying CAD application.
-
 (defun DOSLibLoader (/ prog acadv ext proc fname)
-	; Retrieve CAD platform details
-	(setq prog (getvar "Program"))
-	; Determine the version of the CAD Application
-	; and the arx file type to use
-	(cond
-		; BricsCAD
-		((= prog "BRICSCAD") 
-			(setq acadv (substr (getvar "_VERNUM") 1 2))
-			(setq ext ".brx")
-		)
-		; AutoCAD
-		((= prog "acadv")
-			(setq acadv (substr (getvar "ACADVER") 1 2))
-			(setq ext ".arx")
-		)
-	)
-	; Determine the system's processor architecture
-	(setq proc (= "AMD64" (getenv "PROCESSOR_ARCHITECTURE")))
-	; Build a file name string
-	(if proc
-		(setq fname (strcat "DOSLib" acadv "x64" ext))
-		(setq fname (strcat "DOSLib" acadv ext))
-	)
-	; If found on the search path, load it
-	(if (findfile fname)
-		(arxload fname nil)
-		(prompt (strcat "\n" fname " not found.")) ; Otherwise prompt that it's missing
-	)
-	(princ)
+  ; Retrieve CAD platform details
+  (setq prog (getvar "Program"))
+  ; Determine the version of the CAD Application
+  ; and the arx file type to use
+  (cond
+    ; BricsCAD
+    ((= prog "BRICSCAD") 
+      (setq acadv (substr (getvar "_VERNUM") 1 2))
+      (setq ext ".brx")
+    )
+    ; AutoCAD
+    ((= prog "acadv")
+      (setq acadv (substr (getvar "ACADVER") 1 2))
+      (setq ext ".arx")
+    )
+  )
+  ; Determine the system's processor architecture
+  (setq proc (= "AMD64" (getenv "PROCESSOR_ARCHITECTURE")))
+  ; Build a file name string
+  (if proc
+    (setq fname (strcat "DOSLib" acadv "x64" ext))
+    (setq fname (strcat "DOSLib" acadv ext))
+  )
+  ; If found on the search path, load it
+  (if (findfile fname)
+    (arxload fname nil)
+    (prompt (strcat "\n" fname " not found.")) ; Otherwise prompt that it's missing
+  )
+  (princ)
 )
 ```
 ## Loading On Demand
