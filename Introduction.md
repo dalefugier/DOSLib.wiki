@@ -2,7 +2,7 @@ DOSLib is a library of LISP-callable functions that provide functionality not av
  
 * Drive functions to check for drives, change between drives, and check available disk space.
 * Path functions to manipulate path specifications.
-* Directory functions to create, rename, remove, select, and change directories. Functions to return special operating system directories are also provided.
+* [Directory](https://github.com/dalefugier/DOSLib/wiki/Directory-Functions) functions to create, rename, remove, select, and change directories. Functions to return special operating system directories are also provided.
 * File functions to copy, delete, move, rename, and select files. Functions for getting directory listings, searching and finding multiple instances of files, and changing file attributes are also provided.
 * Printer functions to get and set default printers, and spool print files.
 * Configuration functions to manipulate Windows-style initialization (.INI) files, and access the Windows Registry.
