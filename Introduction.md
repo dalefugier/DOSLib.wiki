@@ -10,7 +10,7 @@ DOSLib is a library of LISP-callable functions that provide functionality not av
 * User interface functions to get strings, integers, reals, and lists from the user. Functions for displaying Windows message boxes, progress meters, and splash screens are also provided.
 * String functions to tokenize strings, extract characters, find characters, insert, remove, and replace characters, and trim characters.
 * Math functions to help with trigonometric calculations, vector manipulation, statistical analysis, and more.
-* CAD functions to save all and close all open files. Functions for previewing drawing and listing xrefs are also provided.
+* [CAD](https://github.com/dalefugier/DOSLib/wiki/CAD-Function) functions to save all and close all open files. Functions for previewing drawing and listing xrefs are also provided.
 * System and other functions, like getting system information, sorting lists, changing the system date and time, manipulating the keyboard, and playing sounds.
 
 ### DOSLib Files
