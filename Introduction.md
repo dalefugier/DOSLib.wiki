@@ -13,6 +13,7 @@ DOSLib is a library of LISP-callable functions that provide functionality not av
 * [CAD functions](https://github.com/dalefugier/DOSLib/wiki/CAD-Function) to save all and close all open files. Functions for previewing drawing and listing xrefs are also provided.
 * [System and other functions](https://github.com/dalefugier/DOSLib/wiki/System-Functions), like getting system information, sorting lists, changing the system date and time, manipulating the keyboard, and playing sounds.
 
+## Installing
 ### DOSLib Files
 #### AutoCAD Files
 |File            |Description                           |
