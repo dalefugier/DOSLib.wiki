@@ -1,4 +1,6 @@
-DOSLib is a library of LISP-callable functions that provide functionality not available in CAD-based LISP programming languages, included with AutoCAD, BricsCAD, and ZWCAD. DOSLib extends the LISP languages, supplied by these applications, by providing the following functionality:
+DOSLib is a library of LISP-callable functions that provide functionality not available in several CAD-based LISP programming languages, including AutoCAD. 
+
+DOSLib extends the LISP languages, supplied by these applications, by providing the following functionality:
  
 * [Drive functions](https://github.com/dalefugier/DOSLib/wiki/Drive-functions) to check for drives, change between drives, and check available disk space.
 * [Path functions](https://github.com/dalefugier/DOSLib/wiki/Path-Functions) to manipulate path specifications.
