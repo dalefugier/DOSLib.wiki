@@ -4,14 +4,14 @@ DOSLib is a library of LISP-callable functions that provide functionality not av
 * [Path functions](https://github.com/dalefugier/DOSLib/wiki/Path-Functions) to manipulate path specifications.
 * [Directory functions](https://github.com/dalefugier/DOSLib/wiki/Directory-Functions) to create, rename, remove, select, and change directories. Functions to return special operating system directories are also provided.
 * [File functions](https://github.com/dalefugier/DOSLib/wiki/File-Functions) to copy, delete, move, rename, and select files. Functions for getting directory listings, searching and finding multiple instances of files, and changing file attributes are also provided.
-* Printer functions to get and set default printers, and spool print files.
-* Configuration functions to manipulate Windows-style initialization (.INI) files, and access the Windows Registry.
-* Process functions to run internal OS commands or other programs.
-* User interface functions to get strings, integers, reals, and lists from the user. Functions for displaying Windows message boxes, progress meters, and splash screens are also provided.
-* String functions to tokenize strings, extract characters, find characters, insert, remove, and replace characters, and trim characters.
-* Math functions to help with trigonometric calculations, vector manipulation, statistical analysis, and more.
-* [CAD functions ](https://github.com/dalefugier/DOSLib/wiki/CAD-Function) to save all and close all open files. Functions for previewing drawing and listing xrefs are also provided.
-* System and other functions, like getting system information, sorting lists, changing the system date and time, manipulating the keyboard, and playing sounds.
+* [Printer functions](https://github.com/dalefugier/DOSLib/wiki/Printer-Functions) to get and set default printers, and spool print files.
+* [Configuration functions](https://github.com/dalefugier/DOSLib/wiki/Configuration-Functions) to manipulate Windows-style initialization (.INI) files, and access the Windows Registry.
+* [Process functions](https://github.com/dalefugier/DOSLib/wiki/Process-Functions) to run internal OS commands or other programs.
+* [User interface functions](https://github.com/dalefugier/DOSLib/wiki/User-Interface-Functions) to get strings, integers, reals, and lists from the user. Functions for displaying Windows message boxes, progress meters, and splash screens are also provided.
+* [String functions](https://github.com/dalefugier/DOSLib/wiki/String-Functions) to tokenize strings, extract characters, find characters, insert, remove, and replace characters, and trim characters.
+* [Math functions](https://github.com/dalefugier/DOSLib/wiki/Math-Functions) to help with trigonometric calculations, vector manipulation, statistical analysis, and more.
+* [CAD functions](https://github.com/dalefugier/DOSLib/wiki/CAD-Function) to save all and close all open files. Functions for previewing drawing and listing xrefs are also provided.
+* [System and other functions](https://github.com/dalefugier/DOSLib/wiki/System-Functions), like getting system information, sorting lists, changing the system date and time, manipulating the keyboard, and playing sounds.
 
 ### DOSLib Files
 #### AutoCAD Files
