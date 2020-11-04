@@ -17,9 +17,9 @@ DOSLib extends the LISP languages, supplied by these applications, by providing 
 
 ## Installing
 Though DOSLib files can be installed in and run from any directory, the following locations are recommended for most environments:
-- A directory specified by the application's `Support File Search Path`.
-- A directory common to multiple users.
-- The directory where the application executable file is located.
+* A directory specified by the application's `Support File Search Path`.
+* A directory common to multiple users.
+* The directory where the application executable file is located.
 
 ### DOSLib Files
 #### AutoCAD Files
@@ -60,7 +60,7 @@ Though DOSLib files can be installed in and run from any directory, the followin
 
 ## Loading
 ### Loading Manually
-You can load DOSLib manually several ways. Check the on-line help or written documentation included with your CAD for details on loading applications.
+You can manually load DOSLib several ways. Check the help documentation included with your CAD for details on loading applications.
 
 To load DOSLib manually from AutoCAD using the `ARX` command:
 * From the AutoCAD command prompt, enter `ARX`.
@@ -72,12 +72,12 @@ To load DOSLib manually from AutoCAD using the `APPLOAD` command:
 * In the `Load Applications` dialog box, select the appropriate DOSLib ARX file from the installation directory, and click `Load`, and then click `Close`.
 
 ### Loading DOSLib Automatically
-DOSLib can also be automatically loaded in several ways. Check the on-line help or written documentation included with your application for details on loading AutoCAD ARX applications.
+You can also automatically load DOSLib in several ways. Check the help documentation included with your CAD for details on loading applications.
 
 To load DOSLib automatically from AutoCAD:
 * Add the appropriate DOSLib ARX filename to the **ACAD.RX** file, or
 * Add an ARXLOAD function to either the **ACAD.LSP** or **menu.MNL** file, or
-* Add appropriate DOSLib ARX to the AutoCAD Startup Suite.
+* Add appropriate DOSLib ARX to the `AutoCAD Startup Suite`.
 
 Note, if you choose the `ARXLOAD` method, the `ARXLOAD` function must be part of the `S::STARTUP` function. This is because AutoCAD does not initialize ARX until `S::STARTUP`. Also, AutoCAD processes the **ACAD.LSP** file before any **menu.MN**L file. If both files have a `S::STARTUP` function, only the function in **menu.MNL** is interpreted.
 
