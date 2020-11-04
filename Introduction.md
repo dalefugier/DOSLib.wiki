@@ -58,3 +58,85 @@ Though DOSLib files can be installed in and run from any directory, the followin
 - A directory specified by the "Support File Search Path" (e.g. _C:\Program Files\AutoCAD\Support)_.
 - A directory common to multiple users (e.g. _Z:\Projects\Support_).
 - The directory where the application executable file is located (e.g. _C:\Program Files\AutoCAD_).
+
+## Loading
+### Loading Manually
+You can load DOSLib manually several ways. Check the on-line help or written documentation included with your CAD for details on loading applications.
+
+To load DOSLib manually from AutoCAD using the `ARX` command:
+* From the AutoCAD command prompt, enter `ARX`.
+* When presented with a list of options, enter `L` for load.
+* In the Select ARX dialog box, select the appropriate DOSLib ARX file from the installation directory, and click `Open`.
+
+To load DOSLib manually from AutoCAD using the `APPLOAD` command:
+* From the AutoCAD command prompt, enter `APPLOAD`.
+* In the `Load Applications` dialog box, select the appropriate DOSLib ARX file from the installation directory, and click `Load`, and then click `Close`.
+
+### Loading DOSLib Automatically
+DOSLib can also be automatically loaded in several ways. Check the on-line help or written documentation included with your application for details on loading AutoCAD ARX applications.
+
+To load DOSLib automatically from AutoCAD:
+Add the appropriate DOSLib ARX filename to the ACAD.RX file, or
+
+Add an ARXLOAD function to either the ACAD.LSP or menu.MNL file, or
+
+Add appropriate DOSLib ARX to the AutoCAD Startup Suite.
+
+ 
+
+If you choose the ARXLOAD method, the ARXLOAD function must be part of the S::STARTUP function. This is because AutoCAD does not initialize ARX until S::STARTUP. Also, AutoCAD processes the ACAD.LSP file before any menu.MNL file. If both files have a S::STARTUP function, only the function in menu.MNL is interpreted.
+
+ 
+
+Also, AutoCAD does not have a system variable that allows you to determine whether or not you are running a 32-bit or a 64-bit version of AutoCAD. So, in order to automatically load the correct version of DOSLib, you will need a function that is similar to the following:
+
+ 
+
+(defun DOSLibLoader (/ acad proc fname)
+
+  ; Determine the version of AutoCAD
+
+  (setq acad (substr (getvar "ACADVER") 1 2))
+
+  ; Determine the system's processor architecture
+
+  (setq proc (= "AMD64" (getenv "PROCESSOR_ARCHITECTURE")))
+
+  ; Build a file name string
+
+  (if proc
+
+    (setq fname (strcat "DOSLib" acad "x64.arx"))
+
+    (setq fname (strcat "DOSLib" acad ".arx"))
+
+  )
+
+  ' If found in AutoCAD's search path, load it
+
+  (if (findfile fname)
+
+    (arxload fname nil)
+
+    (prompt (strcat "\n" fname " not found."))
+
+  )
+
+  (princ)
+
+)
+
+Demand-loading DOSLib
+DOSLib has the ability to be demand-loaded by AutoCAD. Note, applications that implement demand loading on AutoCAD startup will be loaded before those listed in ACAD.RX.
+
+ 
+
+When DOSLib is loaded the first time, using any of the above methods, it automatically registers itself with AutoCAD as an application that can be demand-loaded. The initial configuration is to be demand-loaded at command invocation.
+
+ 
+
+Upon subsequent AutoCAD sessions, it is only necessary to enter 'DOSLIB' from the AutoCAD command prompt to load DOSLib. DOSLib can also be configured to demand-load every time AutoCAD starts. See the dos_demandload function documentation for details.
+
+ 
+
+If you ever change the location of DOSLib, you will need to manually load DOSLib once for it to automatically re-register itself with AutoCAD.
