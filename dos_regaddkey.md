@@ -1,6 +1,6 @@
-Adds a new key to the Windows Registry. This function creates all the keys in  the specified path, if necessary.
+Adds a new key to the Windows Registry. This function creates all the keys in the specified path, if necessary.
 
-<span style="color:red">**WARNING**: Using Registry functions incorrectly can  cause serious problems that may require you to reinstall your operating system.  Use Registry functions carefully.</span>
+**WARNING**: Using Registry functions incorrectly can cause serious problems that may require you to reinstall your operating system.  Use Registry functions carefully.
 
 ### Syntax
 ```
