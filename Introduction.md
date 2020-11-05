@@ -96,7 +96,7 @@ The `DOSLibLoader` function is an example of how you can automatically load the 
       (setq ext ".brx")
     )
     ; AutoCAD
-    ((= prog "acadv")
+    ((= prog "acad")
       (setq acadv (substr (getvar "ACADVER") 1 2))
       (setq ext ".arx")
     )
