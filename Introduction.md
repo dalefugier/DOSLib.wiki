@@ -58,6 +58,7 @@ Though DOSLib files can be installed in and run from any directory, the followin
 |DOSLib20x64.brx |DOSLib for BricsCAD Pro V20 (x64)|
 |DOSLib21x64.brx |DOSLib for BricsCAD Pro V21      |
 |DOSLib22x64.brx |DOSLib for BricsCAD Pro V22      |
+|DOSLib23x64.brx |DOSLib for BricsCAD Pro V23      |
 
 ## Loading
 ### Loading Manually
