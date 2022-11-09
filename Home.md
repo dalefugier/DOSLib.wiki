@@ -1,6 +1,6 @@
 ### DOSLib: Programmer's Reference
 
-Copyright © 1992-2020, Robert McNeel & Associates. All rights reserved.
+Copyright © 1992-2022, Robert McNeel & Associates. All rights reserved.
 
 DOSLib is a trademark of Robert McNeel & Associates.
 
