@@ -1,4 +1,4 @@
-Returns the centroid of a  closed, planar polyline entity.
+Returns the centroid of a closed, planar polyline entity.
 ### Syntax
 ```
 (dos_plinecentroid entity)
