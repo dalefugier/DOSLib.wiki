@@ -7,6 +7,7 @@ dos_anglebetween vector0 vector1)
 `vector0`
 
 The first vector.
+
 `vector1`
 
 The second vector.
