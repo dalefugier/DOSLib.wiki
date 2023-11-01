@@ -1,4 +1,4 @@
-Returns the factorial of a number. The factorial of a number is equal to 1 x 2 x 3 x...* number.
+Returns the factorial of a number. The factorial of a number is equal to 1 x 2 x 3...* number.
 
 ### Syntax
 
