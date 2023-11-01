@@ -1,14 +1,14 @@
 Returns the angle between two 2D or two 3D vectors.
 ### Syntax
 ```
-dos_anglebetween vector0 vector1)
+dos_anglebetween vector1 vector2)
 ```
 ### Parameters
-`vector0`
+`vector1`
 
 The first vector.
 
-`vector1`
+`vector2`
 
 The second vector.
 ### Returns
