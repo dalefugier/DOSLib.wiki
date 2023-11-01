@@ -1,4 +1,4 @@
-Returns e (mathematical constant), or the Euler's number, which is 2.71828182845904523536.
+Returns *e* (mathematical constant), or the Euler's number, which is 2.71828182845904523536.
 
 ### Syntax
 
