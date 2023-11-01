@@ -3,7 +3,7 @@ Calculate the inverse hyperbolic tangent.
 ### Syntax
 
 ```text
-(Calculate the inverse hyperbolic tangent)
+(dos_atanh number)
 ```
 
 ### Parameters
