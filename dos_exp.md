@@ -1,4 +1,4 @@
-Returns e raised to the power of number. The constant e equals 2.71828182845904523536, the base of the natural logarithm.
+Returns *e* raised to the power of number. The constant *e* equals 2.71828182845904523536, the base of the natural logarithm.
 
 ### Syntax
 
@@ -10,11 +10,11 @@ Returns e raised to the power of number. The constant e equals 2.718281828459045
 
 `number`
 
-The exponent applied to the base e.
+The exponent applied to the base *e*.
 
 ### Returns
 
-Returns e raised the power, if successful.
+Returns *e* raised the power, if successful.
 
 **nil** on error.
 
