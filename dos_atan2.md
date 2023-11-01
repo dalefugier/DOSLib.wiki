@@ -14,7 +14,7 @@ The y value.
 
 `x`
 
-The x value
+The x value.
 
 ### Returns
 
