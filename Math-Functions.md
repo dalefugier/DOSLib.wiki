@@ -76,4 +76,4 @@
 [[dos_unitp]] - Determines if a vector is a unit vector.\
 [[dos_vector]] - Creates a vector from two points.\
 [[dos_wedgeproduct]] - Returns the wedge product of two vectors.\
-[[dos_zerop]] - Determines if a vector is a zero vector.\
+[[dos_zerop]] - Determines if a vector is a zero vector.
