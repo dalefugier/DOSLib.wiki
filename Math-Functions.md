@@ -25,7 +25,7 @@
 [[dos_exp]] - Returns e raised to the power of number.\
 [[dos_fact]] - Returns the factorial of a number. \
 [[dos_floor]] - Calculates the floor of a number.\
-[[dos_fmod]] - Calculates the floating-point remainder of x / y. \
+[[dos_fmod]] - Calculates the floating-point remainder of x/y. \
 [[dos_gcd]] - Computes the greatest common divisor of two integers.\
 [[dos_hypot]] - Calculates the hypotenuse.\
 [[dos_interp]] - Performs an interpolation between two numbers.\
