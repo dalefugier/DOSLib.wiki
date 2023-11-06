@@ -1,4 +1,4 @@
-Calculate the hyperbolic tangent of a number.
+Calculates the hyperbolic tangent of a number.
 
 ### Syntax
 
