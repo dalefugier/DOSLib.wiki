@@ -1,4 +1,4 @@
-Calculates the cosine of a number.
+Calculates the cosine of an angle.
 
 ### Syntax
 
