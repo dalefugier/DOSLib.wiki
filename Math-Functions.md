@@ -68,7 +68,7 @@
 [[dos_sqrt]] - Calculates the square root.\
 [[dos_sum]] - Returns the sum of a list of numbers.\
 [[dos_tan]] - Calculates the tangent of a number.\
-[[dos_tanh]] - Calculate the hyperbolic tangent of a number.\
+[[dos_tanh]] - Calculates the hyperbolic tangent of a number.\
 [[dos_tinyp]] - Determines if the length of a vector is very short.\
 [[dos_tripleproduct]] - Returns the triple product of three vectors.\
 [[dos_trunc]] - Truncates a number to a specified number of decimal places.\
