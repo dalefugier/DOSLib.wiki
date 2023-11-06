@@ -14,7 +14,7 @@ A list of real or integer values.
 
 `ascending`
 
-Sort the list in either ascending (**T**) or descending (**nil** order. If omitted, the list is sorted in ascending order.
+Sort the list in either ascending (**T**) or descending (**nil**) order. If omitted, the list is sorted in ascending order.
 
 ### Returns
 
