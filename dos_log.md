@@ -1,4 +1,4 @@
-Calculates the natural logarithm of a number. Natural logarithms are based on the constant e (2.71828182845904523536). Note, this function is the inverse of the **dos_exp** function.
+Calculates the natural logarithm of a number. Natural logarithms are based on the constant *e*, or 2.71828182845904523536. Note, this function is the inverse of the **dos_exp** function.
 
 ### Syntax
 
