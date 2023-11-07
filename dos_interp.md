@@ -3,7 +3,7 @@ Performs an interpolation between two numbers.
 ### Syntax
 
 ```text
-(dos_interp min max t [mode])
+(dos_interp min max val [mode])
 ```
 
 ### Parameters
@@ -16,7 +16,7 @@ The minimum value in the range.
 
 The maximum value in the range.
 
-`t`
+`val`
 
 The normalized value (ranging between 0 and 1) between `min` and `max`. Values of outside this range result in extrapolation.
 
@@ -41,4 +41,10 @@ The result of the interpolation if successful.
 ### Example
 
 ```text
+(setq val 0)
+(while (<= val 1.0)
+  (print (dos_interp 0 255 val))
+  (setq val (+ val 0.1))
+)
+(princ)
 ```
