@@ -3,13 +3,13 @@ Returns the minimum number from a list or series of numbers.
 ### Syntax
 
 ```text
-(dos_min list)
+(dos_min numbers)
 (dos_min number1 ...)
 ```
 
 ### Parameters
 
-`list`
+`numbers`
 
 The list of numbers.
 
