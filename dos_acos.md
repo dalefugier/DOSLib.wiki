@@ -15,6 +15,7 @@ The arccosine of the number, in the range [0, π] radians, if successful.
 ```
 Command: (dos_acos 0.0)
 1.5708
+
 Command: (dos_acos 1.0)
 0
 ```
