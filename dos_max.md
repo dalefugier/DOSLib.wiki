@@ -3,13 +3,13 @@ Returns the maximum number from a list or series of numbers.
 ### Syntax
 
 ```text
-(dos_max list)
+(dos_max numbers)
 (dos_max number1 ...)
 ```
 
 ### Parameters
 
-`list`
+`numbers`
 
 The list of numbers.
 
