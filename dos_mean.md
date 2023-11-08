@@ -28,10 +28,8 @@ The mean value, if successful.
 ```text
 Command: (dos_mean 1 2 3 4 5 6 7 8 9)
 5
-
 Command: (dos_mean '(1 2 3 4 5 6 7 8 9))
 5
-
 Command: (dos_mean '(1 2) '(3 6) '(1 7))
 (1.66667 5)
 ```
