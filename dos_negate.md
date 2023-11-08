@@ -4,7 +4,7 @@ Negates a list or series of numbers. Note, a negated vector has the same magnitu
 
 ```text
 (dos_negate number1 ...)
-(dos_negate numbers1 ...)
+(dos_negate list1 ...)
 ```
 
 ### Parameters
@@ -13,7 +13,7 @@ Negates a list or series of numbers. Note, a negated vector has the same magnitu
 
 The series of numbers.
 
-`numbers1 ...`
+`list1 ...`
 
 The series of numeric lists.
 
