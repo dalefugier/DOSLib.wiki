@@ -16,6 +16,7 @@ The absolute value if successful.
 ```
 Command: (dos_abs 3.14)
 3.14
+
 Command: (dos_abs -3.14)
 3.14
 ```
