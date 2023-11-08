@@ -1,17 +1,24 @@
-Calculates the arccosine (inverse cosine) of a number.
+Returns the angle whose cosine is the specified number.
+
 ### Syntax
 ```
 (dos_acos number)
 ```
+
 ### Parameters
+
 `number`
 
-The number, which should be in the range [-1, 1].
+The number representing a cosine, where `number` must be greater than or equal to -1, but less than or equal to 1.
+
 ### Returns
-The arccosine of the number, in the range [0, π] radians, if successful.
+
+An angle, θ, measured in radians, such that 0 ≤ θ ≤ π, if successful.
 
 **nil** on error.
+
 ### Example
+
 ```
 Command: (dos_acos 0.0)
 1.5708
