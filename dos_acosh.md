@@ -15,6 +15,7 @@ The inverse hyperbolic cosine of the number, if successful.
 ```
 Command: (dos_acosh 1)
 0
+
 Command: (dos_acosh 10)
 2.99322
 ```
