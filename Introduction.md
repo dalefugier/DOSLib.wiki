@@ -36,6 +36,7 @@ Though DOSLib files can be installed in and run from any directory, the followin
 |DOSLib23.arx    |DOSLib for AutoCAD 2019 and 2020 (x86)|
 |DOSLib23x64.arx |DOSLib for AutoCAD 2019 and 2020 (x64)|
 |DOSLib24x64.arx |DOSLib for AutoCAD 2021 through 2024  |
+|DOSLib25x64.arx |DOSLib for AutoCAD 2025               |
  
 #### BricsCAD Files
 |File            |Description                      |
