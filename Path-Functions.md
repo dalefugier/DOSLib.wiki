@@ -13,7 +13,7 @@
 [[dos_longpath]] - Converts a short path name to a long path name.\
 [[dos_makepath]] - Creates a single path from components.\
 [[dos_path]] - Returns the current search path.\
-[[dos_pathbackslash]] - Adds or removes a tailing backslash from a path string.\
+[[dos_pathbackslash]] - Adds or removes a trailing backslash from a path string.\
 [[dos_pathextension]] - Adds, modifies, or removes the extension from a path string.\
 [[dos_pathquotes]] - Adds or removes surrounding double-quotes from a path string.\
 [[dos_relativepath]] - Creates a relative path from one file or folder to another.\

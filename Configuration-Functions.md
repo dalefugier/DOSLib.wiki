@@ -8,7 +8,7 @@
 [[dos_regget]] - Returns a string value or enumerates value names from the Windows Registry.\
 [[dos_reggetint]] - Returns an integer value from the Windows Registry.\
 [[dos_reggetstr]] - Returns a string value from the Windows Registry.\
-[[dos_reggettype]] - Returns the value type of a entry in the Windows Registry.\
+[[dos_reggettype]] - Returns the value type of an entry in the Windows Registry.\
 [[dos_regkey]] - Enumerates value names from the Windows Registry.\
 [[dos_regset]] - Modifies a string value in the Windows Registry.\
 [[dos_regsetint]] - Modifies an integer value in the Windows Registry.\
