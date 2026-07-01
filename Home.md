@@ -1,4 +1,4 @@
-### DOSLib: Programmer's Reference
+### DOSLib Programmer's Reference
 
 <img width="128" height="128" src="https://github.com/dalefugier/DOSLib/raw/master/resources/doslib.png">
 
