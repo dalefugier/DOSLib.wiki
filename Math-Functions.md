@@ -29,6 +29,7 @@
 [[dos_gcd]] - Computes the greatest common divisor of two integers.\
 [[dos_hypot]] - Calculates the hypotenuse.\
 [[dos_interp]] - Performs an interpolation between two numbers.\
+[[dos_isprime]] - Determines if an integer is a prime number.\
 [[dos_lcm]] - Computes the least common multiple of two integers.\
 [[dos_length]] - Calculates the length of a vector.\
 [[dos_log]] - Calculates the natural logarithm of a number.\
@@ -47,6 +48,7 @@
 [[dos_orthonormalp]] - Determines if vectors are orthonormal.\
 [[dos_parallelp]] - Determines if vectors are parallel.\
 [[dos_parameterize]] - Converts a normalized parameter, or value, to a parameter.\
+[[dos_permute]] - Returns all permutations of the elements in a list.\
 [[dos_perpendicularp]] - Determines if vectors are perpendicular.\
 [[dos_perpendicularto]] - Calculates a perpendicular vector.\
 [[dos_phi]] - Returns Phi, the golden ratio.\

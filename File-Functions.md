@@ -17,6 +17,7 @@
 [[dos_getfiled]] - Displays a single-selection file dialog box.\
 [[dos_getfilem]] - Displays a multiple-selection file dialog box.\
 [[dos_getfilenav]] - Displays an AutoCAD-style file selection dialog box.\
+[[dos_isfilename]] - Verifies that a string is a valid filename.\
 [[dos_mergefiles]] - Merges two or more files into a single file.\
 [[dos_move]] - Moves a file.\
 [[dos_openp]] - Checks the open status of a file.\

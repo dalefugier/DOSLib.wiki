@@ -5,5 +5,6 @@
 [[dos_drivetype]] - Returns the type of a drive.\
 [[dos_filesys]] - Returns the file system type of a drive.\
 [[dos_format]] - Prepares a disk or diskette for use.\
+[[dos_hdserialno]] - Returns the serial number of a physical hard drive.\
 [[dos_label]] - Returns or sets the volume label of a drive.\
 [[dos_serialno]] - Returns the serial number of a drive.
