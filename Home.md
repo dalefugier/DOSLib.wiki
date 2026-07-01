@@ -1,5 +1,7 @@
 ### DOSLib: Programmer's Reference
 
+<img width="128" height="128" src="https://github.com/dalefugier/DOSLib/raw/master/resources/doslib.png">
+
 Copyright © 1992-2026, Robert McNeel & Associates. All rights reserved.
 
 DOSLib is a trademark of Robert McNeel & Associates.
